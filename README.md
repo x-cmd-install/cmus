@@ -24,16 +24,6 @@ Total: **43,143** lines of code across **182** files in the top 5 languages.
 | Makefile | 301 | 48 | 106 | 2 |
 | Python | 158 | 25 | 31 | 3 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.3 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/cmus/cmus>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 7 | 0 | 5 | 0 |
-| last60d | 2026-10-01 | 1 | 1 | 10 | 0 | 8 | 3 |
-| 90d | 2026-09-01 | 1 | 8 | 11 | 0 | 10 | 9 |
-| last180d | 2026-06-03 | 1 | 12 | 12 | 0 | 12 | 14 |
-| 360d | 2025-12-05 | 1 | 18 | 17 | 4 | 23 | 20 |
-| last720d | 2024-12-10 | 1 | 34 | 19 | 33 | 38 | 64 |
+| 30d | 2026-11-01 | 0 | 0 | 7 | 0 | 5 | 0 |
+| last60d | 2026-10-02 | 1 | 1 | 10 | 0 | 8 | 3 |
+| 90d | 2026-09-02 | 1 | 8 | 11 | 0 | 10 | 9 |
+| last180d | 2026-06-04 | 1 | 12 | 12 | 0 | 12 | 14 |
+| 360d | 2025-12-06 | 1 | 18 | 17 | 4 | 23 | 20 |
+| last720d | 2024-12-11 | 1 | 34 | 19 | 33 | 38 | 64 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for cmus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:11:49Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:29:25Z._
