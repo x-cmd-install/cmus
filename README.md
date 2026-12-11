@@ -37,22 +37,22 @@ Total: **43,143** lines of code across **182** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,311 · **Forks**: 524 · **Open issues**: 978 · **Contributors**: 147
+- **Stars**: 6,312 · **Forks**: 524 · **Open issues**: 980 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 345 · **Open PRs**: 24 · **Closed issues**: 768 · **Open issues**: 210 · **Commits**: 2388
+- **Releases**: 12 · **Merged PRs**: 345 · **Open PRs**: 25 · **Closed issues**: 768 · **Open issues**: 212 · **Commits**: 2388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 9 | 0 | 5 | 0 |
-| last60d | 2026-10-11 | 1 | 1 | 11 | 0 | 5 | 2 |
-| 90d | 2026-09-11 | 1 | 8 | 13 | 0 | 10 | 9 |
-| last180d | 2026-06-13 | 1 | 12 | 14 | 0 | 12 | 14 |
-| 360d | 2025-12-15 | 1 | 15 | 19 | 4 | 21 | 18 |
-| last720d | 2024-12-20 | 1 | 34 | 21 | 33 | 38 | 64 |
+| 30d | 2026-11-11 | 0 | 0 | 10 | 0 | 6 | 0 |
+| last60d | 2026-10-12 | 1 | 1 | 12 | 0 | 7 | 2 |
+| 90d | 2026-09-12 | 1 | 8 | 14 | 0 | 12 | 9 |
+| last180d | 2026-06-14 | 1 | 12 | 15 | 0 | 14 | 14 |
+| 360d | 2025-12-16 | 1 | 15 | 20 | 4 | 23 | 18 |
+| last720d | 2024-12-21 | 1 | 34 | 22 | 33 | 40 | 64 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for cmus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:36:44Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:10:08Z._
