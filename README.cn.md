@@ -24,6 +24,16 @@ x install cmus
 | Makefile | 301 | 48 | 106 | 2 |
 | Python | 158 | 25 | 31 | 3 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.3 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/cmus/cmus>
@@ -37,7 +47,7 @@ x install cmus
 
 ## 流行度
 
-- **Star**: 6,312 · **Fork**: 524 · **开放 issue**: 980 · **贡献者**: 147
+- **Star**: 6,313 · **Fork**: 524 · **开放 issue**: 980 · **贡献者**: 147
 
 ## 累计统计
 
@@ -47,12 +57,12 @@ x install cmus
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 10 | 0 | 6 | 0 |
-| last60d | 2026-10-12 | 1 | 1 | 12 | 0 | 7 | 2 |
-| 90d | 2026-09-12 | 1 | 8 | 14 | 0 | 12 | 9 |
-| last180d | 2026-06-14 | 1 | 12 | 15 | 0 | 14 | 14 |
-| 360d | 2025-12-16 | 1 | 15 | 20 | 4 | 23 | 18 |
-| last720d | 2024-12-21 | 1 | 34 | 22 | 33 | 40 | 64 |
+| 30d | 2026-11-12 | 0 | 0 | 10 | 0 | 6 | 0 |
+| last60d | 2026-10-13 | 1 | 1 | 12 | 0 | 7 | 2 |
+| 90d | 2026-09-13 | 1 | 8 | 14 | 0 | 12 | 9 |
+| last180d | 2026-06-15 | 1 | 12 | 15 | 0 | 14 | 14 |
+| 360d | 2025-12-17 | 1 | 15 | 20 | 4 | 23 | 18 |
+| last720d | 2024-12-22 | 1 | 34 | 22 | 33 | 40 | 64 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ cmus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:10:08Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:24:49Z._
