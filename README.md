@@ -14,13 +14,13 @@ x install cmus
 
 ## Code insight
 
-Total: **43,143** lines of code across **182** files in the top 5 languages.
+Total: **43,514** lines of code across **182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 36,842 | 3,515 | 6,404 | 96 |
-| CHeader | 4,083 | 2,230 | 907 | 73 |
-| Sh | 1,691 | 285 | 202 | 8 |
+| C | 37,123 | 3,525 | 6,436 | 96 |
+| CHeader | 4,150 | 2,248 | 923 | 73 |
+| Sh | 1,714 | 288 | 204 | 8 |
 | Makefile | 301 | 48 | 106 | 2 |
 | Python | 158 | 25 | 31 | 3 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.13.0` (2026-10-28)
-- **Last commit**: 2026-10-28
+- **Latest**: `v2.13.1` (2026-12-14)
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 6,314 · **Forks**: 524 · **Open issues**: 980 · **Contributors**: 147
+- **Stars**: 6,313 · **Forks**: 524 · **Open issues**: 981 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 345 · **Open PRs**: 25 · **Closed issues**: 768 · **Open issues**: 212 · **Commits**: 2388
+- **Releases**: 13 · **Merged PRs**: 355 · **Open PRs**: 16 · **Closed issues**: 772 · **Open issues**: 209 · **Commits**: 2447
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 10 | 0 | 6 | 0 |
-| last60d | 2026-10-14 | 1 | 1 | 12 | 0 | 7 | 2 |
-| 90d | 2026-09-14 | 1 | 8 | 14 | 0 | 12 | 9 |
-| last180d | 2026-06-16 | 1 | 12 | 15 | 0 | 14 | 14 |
-| 360d | 2025-12-18 | 1 | 15 | 20 | 4 | 23 | 18 |
-| last720d | 2024-12-23 | 1 | 34 | 22 | 33 | 40 | 64 |
+| 30d | 2026-11-14 | 1 | 10 | 1 | 3 | 4 | 59 |
+| last60d | 2026-10-15 | 2 | 11 | 3 | 3 | 5 | 61 |
+| 90d | 2026-09-15 | 2 | 18 | 5 | 3 | 10 | 68 |
+| last180d | 2026-06-17 | 2 | 22 | 6 | 3 | 12 | 73 |
+| 360d | 2025-12-19 | 2 | 25 | 11 | 7 | 21 | 77 |
+| last720d | 2024-12-24 | 2 | 44 | 13 | 36 | 38 | 123 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cmus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:08:41Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:01:12Z._
