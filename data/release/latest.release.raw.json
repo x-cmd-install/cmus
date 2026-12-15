@@ -43,13 +43,13 @@
   "body": "This is a pretty big patch release, fixing a build issue on macOS/BSD, and a lot of longstanding bugs (especially around memory safety, integer wraparound, and some of the lesser-used formats).\r\n\r\nThis release also fixes a security issue reported by @deus-rex-sec which would allow a malicious WAV file to write arbitrary data past the end of a heap-allocated buffer in `wav_read_comments`.\r\n\r\n## What's Changed\r\n* Fix various integer handling issues by @pgaskin in https://github.com/cmus/cmus/pull/1541\r\n* Honor RIFF chunk padding by @pgaskin in https://github.com/cmus/cmus/pull/1542\r\n* More bugfixes by @pgaskin in https://github.com/cmus/cmus/pull/1545\r\n* Various ffmpeg fixes by @pgaskin in https://github.com/cmus/cmus/pull/1544\r\n* Only declare _XOPEN_SOURCE if required for wcwidth by @pgaskin in https://github.com/cmus/cmus/pull/1540\r\n* Fix AAC files jumping to the middle after the first seek by @pgaskin in https://github.com/cmus/cmus/pull/1546\r\n* Fix some command parsing bugs by @pgaskin in https://github.com/cmus/cmus/pull/1550\r\n* Add openSUSE dependencies to README by @Avinesh in https://github.com/cmus/cmus/pull/1547\r\n* Fix CDDB with multiple matches and update default to gnudb.org by @gavtroy in https://github.com/cmus/cmus/pull/1552\r\n* Check fclose of autosave.tmp before rename by @gavtroy in https://github.com/cmus/cmus/pull/1553\r\n\r\n## New Contributors\r\n* @Avinesh made their first contribution in https://github.com/cmus/cmus/pull/1547\r\n\r\n**Full Changelog**: https://github.com/cmus/cmus/compare/v2.13.0...v2.13.1",
   "reactions": {
     "url": "https://api.github.com/repos/cmus/cmus/releases/481101231/reactions",
-    "total_count": 2,
-    "+1": 2,
+    "total_count": 4,
+    "+1": 3,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 0,
+    "heart": 1,
     "rocket": 0,
     "eyes": 0
   },
