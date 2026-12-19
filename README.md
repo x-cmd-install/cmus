@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,315 · **Forks**: 525 · **Open issues**: 981 · **Contributors**: 149
+- **Stars**: 6,316 · **Forks**: 525 · **Open issues**: 981 · **Contributors**: 149
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 10 | 2 | 3 | 3 | 59 |
-| last60d | 2026-10-19 | 2 | 11 | 4 | 3 | 5 | 61 |
-| 90d | 2026-09-19 | 2 | 18 | 6 | 3 | 10 | 68 |
-| last180d | 2026-06-21 | 2 | 22 | 7 | 3 | 11 | 73 |
-| 360d | 2025-12-23 | 2 | 25 | 12 | 7 | 19 | 77 |
-| last720d | 2024-12-28 | 2 | 44 | 14 | 36 | 37 | 123 |
+| 30d | 2026-11-19 | 1 | 10 | 2 | 3 | 3 | 59 |
+| last60d | 2026-10-20 | 2 | 11 | 3 | 3 | 5 | 61 |
+| 90d | 2026-09-20 | 2 | 18 | 5 | 3 | 9 | 68 |
+| last180d | 2026-06-22 | 2 | 22 | 7 | 3 | 11 | 73 |
+| 360d | 2025-12-24 | 2 | 25 | 12 | 7 | 19 | 77 |
+| last720d | 2024-12-29 | 2 | 44 | 14 | 36 | 37 | 123 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cmus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:43Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:59:50Z._
