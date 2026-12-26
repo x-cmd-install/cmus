@@ -1,5 +1,5 @@
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cmus
   binnames:
     - cmus
@@ -14,7 +14,7 @@
   categories:
     - sound
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cmus
   binnames:
     - cmus
@@ -37,21 +37,17 @@
   summary: A small and fast text mode music player
   categories:
     - Sound
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: nix_stable_25_05
   srcname: cmus
-  binnames:
-    - cmus
-    - cmus-plugin-ffmpeg
   visiblename: cmus
-  version: 2.9.1
-  origversion: 2.9.1-1
+  version: 2.12.0
+  origversion: null
   status: outdated
+  summary: Small, fast and powerful console music player for Linux and *BSD
   maintainers:
-    - debian-multimedia@lists.debian.org
-    - rak@debian.org
-  categories:
-    - sound
+    - oxij@oxij.org
+  licenses:
+    - GPL-2.0
 - repo: adelie_current
   subrepo: user
   srcname: cmus
@@ -156,6 +152,17 @@
     - nospam@bpiotrowski.pl
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: cmus
+  visiblename: cmus
+  version: 2.12.0
+  origversion: null
+  status: outdated
+  summary: Small, fast and powerful console music player for Linux and *BSD
+  maintainers:
+    - oxij@oxij.org
+  licenses:
+    - GPL-2.0
 - repo: alpine_3_19
   subrepo: community
   srcname: cmus
@@ -282,6 +289,151 @@
   origversion: 2.12.0-r0
   status: outdated
   summary: feature-rich ncurses-based music player (documentation)
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: cmus
+  binnames:
+    - cmus
+    - cmus-plugin-ffmpeg
+  visiblename: cmus
+  version: 2.9.1
+  origversion: 2.9.1-1
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - rak@debian.org
+  categories:
+    - sound
+- repo: alpine_3_21
+  subrepo: community
+  srcname: cmus
+  binname: cmus-zsh-completion
+  visiblename: cmus-zsh-completion
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Zsh completions for cmus
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: cmus
+  binname: cmus
+  visiblename: cmus
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: feature-rich ncurses-based music player
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: cmus
+  binname: cmus-bash-completion
+  visiblename: cmus-bash-completion
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Bash completions for cmus
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: cmus
+  binname: cmus-doc
+  visiblename: cmus-doc
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: feature-rich ncurses-based music player (documentation)
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: cmus
+  binname: cmus-zsh-completion
+  visiblename: cmus-zsh-completion
+  version: 2.12.0
+  origversion: 2.12.0-r0
+  status: outdated
+  summary: Zsh completions for cmus
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: cmus
+  binname: cmus
+  visiblename: cmus
+  version: 2.12.0
+  origversion: 2.12.0-r3
+  status: outdated
+  summary: feature-rich ncurses-based music player
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: cmus
+  binname: cmus-bash-completion
+  visiblename: cmus-bash-completion
+  version: 2.12.0
+  origversion: 2.12.0-r3
+  status: outdated
+  summary: Bash completions for cmus
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: cmus
+  binname: cmus-doc
+  visiblename: cmus-doc
+  version: 2.12.0
+  origversion: 2.12.0-r3
+  status: outdated
+  summary: feature-rich ncurses-based music player (documentation)
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: cmus
+  binname: cmus-zsh-completion
+  visiblename: cmus-zsh-completion
+  version: 2.12.0
+  origversion: 2.12.0-r3
+  status: outdated
+  summary: Zsh completions for cmus
+  maintainers:
+    - nospam@bpiotrowski.pl
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: cmus
+  binname: cmus
+  visiblename: cmus
+  version: 2.12.0
+  origversion: 2.12.0-r3
+  status: outdated
+  summary: feature-rich ncurses-based music player
   maintainers:
     - nospam@bpiotrowski.pl
   licenses:
@@ -301,151 +453,6 @@
     - rak@debian.org
   categories:
     - sound
-- repo: alpine_3_21
-  subrepo: community
-  srcname: cmus
-  binname: cmus-zsh-completion
-  visiblename: cmus-zsh-completion
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Zsh completions for cmus
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: cmus
-  binname: cmus
-  visiblename: cmus
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: feature-rich ncurses-based music player
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: cmus
-  binname: cmus-bash-completion
-  visiblename: cmus-bash-completion
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Bash completions for cmus
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: cmus
-  binname: cmus-doc
-  visiblename: cmus-doc
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: feature-rich ncurses-based music player (documentation)
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: cmus
-  binname: cmus-zsh-completion
-  visiblename: cmus-zsh-completion
-  version: 2.12.0
-  origversion: 2.12.0-r0
-  status: outdated
-  summary: Zsh completions for cmus
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: cmus
-  binname: cmus
-  visiblename: cmus
-  version: 2.12.0
-  origversion: 2.12.0-r3
-  status: outdated
-  summary: feature-rich ncurses-based music player
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: cmus
-  binname: cmus-bash-completion
-  visiblename: cmus-bash-completion
-  version: 2.12.0
-  origversion: 2.12.0-r3
-  status: outdated
-  summary: Bash completions for cmus
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: cmus
-  binname: cmus-doc
-  visiblename: cmus-doc
-  version: 2.12.0
-  origversion: 2.12.0-r3
-  status: outdated
-  summary: feature-rich ncurses-based music player (documentation)
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: cmus
-  binname: cmus-zsh-completion
-  visiblename: cmus-zsh-completion
-  version: 2.12.0
-  origversion: 2.12.0-r3
-  status: outdated
-  summary: Zsh completions for cmus
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: cmus
-  binname: cmus
-  visiblename: cmus
-  version: 2.12.0
-  origversion: 2.12.0-r3
-  status: outdated
-  summary: feature-rich ncurses-based music player
-  maintainers:
-    - nospam@bpiotrowski.pl
-  licenses:
-    - GPL-2.0-or-later
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: cmus
-  binnames:
-    - cmus
-    - cmus-plugin-ffmpeg
-  visiblename: cmus
-  version: 2.12.0
-  origversion: 2.12.0-1
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - rak@debian.org
-  categories:
-    - sound
 - repo: alpine_3_24
   subrepo: community
   srcname: cmus
@@ -542,9 +549,9 @@
   srcname: cmus
   binname: cmus
   visiblename: cmus
-  version: 2.13.0
-  origversion: 2.13.0-r0
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: newest
   summary: feature-rich ncurses-based music player
   maintainers:
     - nospam@bpiotrowski.pl
@@ -555,9 +562,9 @@
   srcname: cmus
   binname: cmus-bash-completion
   visiblename: cmus-bash-completion
-  version: 2.13.0
-  origversion: 2.13.0-r0
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: newest
   summary: Bash completions for cmus
   maintainers:
     - nospam@bpiotrowski.pl
@@ -568,9 +575,9 @@
   srcname: cmus
   binname: cmus-doc
   visiblename: cmus-doc
-  version: 2.13.0
-  origversion: 2.13.0-r0
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: newest
   summary: feature-rich ncurses-based music player (documentation)
   maintainers:
     - nospam@bpiotrowski.pl
@@ -581,9 +588,9 @@
   srcname: cmus
   binname: cmus-zsh-completion
   visiblename: cmus-zsh-completion
-  version: 2.13.0
-  origversion: 2.13.0-r0
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: newest
   summary: Zsh completions for cmus
   maintainers:
     - nospam@bpiotrowski.pl
@@ -801,17 +808,36 @@
     - GPL-2.0
   categories:
     - Debug
-- repo: nix_stable_25_05
+- repo: kali_rolling
+  subrepo: main
   srcname: cmus
+  binnames:
+    - cmus
+    - cmus-plugin-ffmpeg
   visiblename: cmus
   version: 2.12.0
-  origversion: null
+  origversion: 2.12.0-3
   status: outdated
-  summary: Small, fast and powerful console music player for Linux and *BSD
   maintainers:
-    - oxij@oxij.org
-  licenses:
-    - GPL-2.0
+    - debian-multimedia@lists.debian.org
+    - rak@debian.org
+  categories:
+    - sound
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: cmus
+  binnames:
+    - cmus
+    - cmus-plugin-ffmpeg
+  visiblename: cmus
+  version: 2.12.0
+  origversion: 2.12.0-1
+  status: outdated
+  maintainers:
+    - debian-multimedia@lists.debian.org
+    - rak@debian.org
+  categories:
+    - sound
 - repo: debian_14
   subrepo: forky/main
   srcname: cmus
@@ -904,7 +930,7 @@
   binname: cmus
   visiblename: audio/cmus
   version: 2.13.1
-  origversion: null
+  origversion: 2.13.1_1
   status: newest
   summary: Console-based music player with really cool features
   maintainers:
@@ -976,32 +1002,6 @@
   origversion: null
   status: rolling
   summary: Music player with an ncurses based interface
-- repo: kali_rolling
-  subrepo: main
-  srcname: cmus
-  binnames:
-    - cmus
-    - cmus-plugin-ffmpeg
-  visiblename: cmus
-  version: 2.12.0
-  origversion: 2.12.0-3
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - rak@debian.org
-  categories:
-    - sound
-- repo: nix_stable_25_11
-  srcname: cmus
-  visiblename: cmus
-  version: 2.12.0
-  origversion: null
-  status: outdated
-  summary: Small, fast and powerful console music player for Linux and *BSD
-  maintainers:
-    - oxij@oxij.org
-  licenses:
-    - GPL-2.0
 - repo: kiss_community
   subrepo: community
   srcname: cmus
@@ -1111,9 +1111,9 @@
   binnames:
     - cmus
   visiblename: cmus
-  version: 2.13.0
-  origversion: 2.13.0-1.mga11.tainted
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-1.mga11.tainted
+  status: newest
   summary: A powerful ncurses-based music player
   licenses:
     - GPLv2
@@ -1125,9 +1125,9 @@
   binnames:
     - cmus
   visiblename: cmus
-  version: 2.13.0
-  origversion: 2.13.0-1.mga11
-  status: outdated
+  version: 2.13.1
+  origversion: 2.13.1-1.mga11
+  status: newest
   summary: A powerful ncurses-based music player
   licenses:
     - GPLv2
@@ -1712,7 +1712,7 @@
   srcname: cmus
   binname: cmus
   visiblename: cmus
-  version: 2.9.1
+  version: 2.13.0
   origversion: null
   status: outdated
   summary: A small, fast and powerful console music player.
@@ -1938,6 +1938,18 @@
     - rak@debian.org
   categories:
     - universe/sound
+- repo: vaur
+  srcname: cmus-git
+  binname: cmus-git
+  visiblename: cmus-git
+  version: v2.9.1.r25.g54d7213
+  origversion: v2.9.1.r25.g54d7213-2
+  status: rolling
+  summary: Small, fast and powerful console music player for Unix-like operating systems.
+  maintainers:
+    - eveharthbrooke@aur
+  licenses:
+    - GPL
 - repo: void_x86_64
   subrepo: x86_64
   srcname: cmus
@@ -2130,12 +2142,3 @@
   summary: Feature-rich ncurses-based music player
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q1940750
-  visiblename: cmus
-  version: 2.13.0
-  origversion: null
-  status: outdated
-  summary: console audio player for Unix-like operating systems
-  licenses:
-    - GNU General Public License, version 2.0 or later
