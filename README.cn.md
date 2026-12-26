@@ -47,7 +47,7 @@ x install cmus
 
 ## 流行度
 
-- **Star**: 6,318 · **Fork**: 524 · **开放 issue**: 981 · **贡献者**: 149
+- **Star**: 6,319 · **Fork**: 524 · **开放 issue**: 981 · **贡献者**: 149
 
 ## 累计统计
 
@@ -57,12 +57,30 @@ x install cmus
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 10 | 3 | 3 | 2 | 59 |
-| last60d | 2026-10-26 | 2 | 10 | 4 | 3 | 5 | 60 |
-| 90d | 2026-09-26 | 2 | 11 | 7 | 3 | 8 | 62 |
-| last180d | 2026-06-28 | 2 | 22 | 9 | 3 | 11 | 73 |
-| 360d | 2025-12-30 | 2 | 25 | 13 | 7 | 19 | 77 |
-| last720d | 2025-01-04 | 2 | 44 | 14 | 36 | 36 | 123 |
+| 30d | 2026-11-26 | 1 | 10 | 3 | 3 | 2 | 59 |
+| last60d | 2026-10-27 | 2 | 10 | 4 | 3 | 5 | 60 |
+| 90d | 2026-09-27 | 2 | 11 | 7 | 3 | 8 | 62 |
+| last180d | 2026-06-29 | 2 | 22 | 9 | 3 | 11 | 73 |
+| 360d | 2025-12-31 | 2 | 25 | 13 | 7 | 19 | 77 |
+| last720d | 2025-01-05 | 2 | 44 | 14 | 36 | 36 | 123 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cmus) 上共有 **158** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**126** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.12.0` | ⚠️ outdated |
+| Debian 14 | `2.12.0` | ⚠️ outdated |
+| Debian 13 | `2.12.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.12.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
+| Arch | `2.13.1` | ✅ latest |
+| Homebrew | `2.13.1` | ✅ latest |
+| Nix unstable | `2.12.0` | ⚠️ outdated |
+| Void | `2.12.0` | ⚠️ outdated |
+| Alpine edge | `2.13.1` | ✅ latest |
+| openSUSE Tumbleweed | `2.13.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -73,4 +91,4 @@ cmus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:59:25Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:33:21Z._
