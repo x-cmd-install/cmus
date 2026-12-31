@@ -47,40 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,323 · **Forks**: 523 · **Open issues**: 981 · **Contributors**: 149
+- **Stars**: 6,323 · **Forks**: 525 · **Open issues**: 981 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 355 · **Open PRs**: 18 · **Closed issues**: 772 · **Open issues**: 209 · **Commits**: 2447
+- **Releases**: 13 · **Merged PRs**: 355 · **Open PRs**: 20 · **Closed issues**: 772 · **Open issues**: 209 · **Commits**: 2447
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 4 | 3 | 1 | 2 | 11 |
-| last60d | 2026-10-31 | 1 | 10 | 4 | 3 | 5 | 59 |
-| 90d | 2026-10-01 | 2 | 11 | 7 | 3 | 8 | 62 |
-| last180d | 2026-07-03 | 2 | 22 | 9 | 3 | 11 | 73 |
-| 360d | 2026-01-04 | 2 | 25 | 13 | 7 | 19 | 75 |
-| last720d | 2025-01-09 | 2 | 44 | 14 | 35 | 36 | 123 |
-
-## Distribution status
-
-Reported by **160** distros on [repology.org](https://repology.org/project/cmus). **29** are ✅ on the latest upstream release, **119** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.12.0` | ⚠️ outdated |
-| Debian 14 | `2.12.0` | ⚠️ outdated |
-| Debian 13 | `2.12.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.12.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.10.0` | ⚠️ outdated |
-| Arch | `2.13.1` | ✅ latest |
-| Homebrew | `2.13.1` | ✅ latest |
-| Nix unstable | `2.12.0` | ⚠️ outdated |
-| Void | `2.12.0` | ⚠️ outdated |
-| Alpine edge | `2.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.13.0` | ⚠️ outdated |
+| 30d | 2026-12-01 | 1 | 4 | 5 | 1 | 2 | 11 |
+| last60d | 2026-11-01 | 1 | 10 | 6 | 3 | 5 | 59 |
+| 90d | 2026-10-02 | 2 | 11 | 9 | 3 | 8 | 62 |
+| last180d | 2026-07-04 | 2 | 22 | 11 | 3 | 11 | 73 |
+| 360d | 2026-01-05 | 2 | 24 | 15 | 7 | 19 | 75 |
+| last720d | 2025-01-10 | 2 | 44 | 16 | 35 | 36 | 123 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for cmus lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:06Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:25Z._
